@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Internal Medicine AI-Assisted Clinic</title>
+    <meta
+      name="description"
+      content="Phase 2 clinical management dashboard with real-time synthetic cohort analytics, KPI traceability, dark mode, grounded Gemini AI consult, Phase 1 guidelines, Phase 3 red-flag automation logs, and Phase 4 bilingual English/Arabic patient summaries."
+    />
+    <meta property="og:title" content="Internal Medicine AI-Assisted Clinic" />
+    <meta
+      property="og:description"
+      content="Phase 2 clinical management dashboard with real-time analytics, KPI traceability, dark mode, and reference-grounded Gemini AI consult."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('im-clinic-theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-canvas text-ink antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

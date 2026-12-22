@@ -1,0 +1,6 @@
+{
+  "name": "Internal Medicine AI-Assisted Clinic",
+  "description": "Phase 2 clinical management dashboard with real-time synthetic cohort analytics, KPI traceability, dark mode, grounded Gemini AI consult, Phase 1 guidelines, Phase 3 red-flag automation logs, and Phase 4 bilingual English/Arabic patient summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,151 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-arabic: "IBM Plex Sans Arabic", "Plus Jakarta Sans", sans-serif;
+
+  --color-canvas: var(--clinic-canvas);
+  --color-surface: var(--clinic-surface);
+  --color-surface-muted: var(--clinic-surface-muted);
+  --color-line: var(--clinic-line);
+  --color-line-strong: var(--clinic-line-strong);
+  --color-ink: var(--clinic-ink);
+  --color-ink-muted: var(--clinic-ink-muted);
+  --color-ink-subtle: var(--clinic-ink-subtle);
+  --color-navy: var(--clinic-navy);
+  --color-teal: var(--clinic-teal);
+  --color-teal-soft: var(--clinic-teal-soft);
+  --color-stable: var(--clinic-stable);
+  --color-stable-soft: var(--clinic-stable-soft);
+  --color-urgent: var(--clinic-urgent);
+  --color-urgent-soft: var(--clinic-urgent-soft);
+  --color-danger: var(--clinic-danger);
+  --color-danger-soft: var(--clinic-danger-soft);
+}
+
+:root {
+  color-scheme: light;
+  --clinic-canvas: #eef3f7;
+  --clinic-surface: #ffffff;
+  --clinic-surface-muted: #e6edf4;
+  --clinic-line: #d6e0ea;
+  --clinic-line-strong: #bfcddc;
+  --clinic-ink: #0f1f30;
+  --clinic-ink-muted: #425468;
+  --clinic-ink-subtle: #607286;
+  --clinic-navy: #0e2a47;
+  --clinic-teal: #0b7a75;
+  --clinic-teal-soft: #ddf2f0;
+  --clinic-stable: #15803d;
+  --clinic-stable-soft: #e6f7ee;
+  --clinic-urgent: #b45309;
+  --clinic-urgent-soft: #fef3dc;
+  --clinic-danger: #b91c1c;
+  --clinic-danger-soft: #fdecec;
+  --clinic-sidebar-bg: #0e2a47;
+  --clinic-sidebar-border: rgba(255, 255, 255, 0.1);
+  --clinic-sidebar-ink: #f8fafc;
+  --clinic-sidebar-muted: #b7c8da;
+  --clinic-sidebar-subtle: #89a2bc;
+  --clinic-sidebar-hover: rgba(255, 255, 255, 0.08);
+  --clinic-sidebar-active-bg: rgba(45, 212, 191, 0.16);
+  --clinic-sidebar-active-ink: #5eead4;
+  --clinic-card-shadow: 0 1px 2px rgba(14, 42, 71, 0.04), 0 4px 14px -4px rgba(14, 42, 71, 0.05);
+}
+
+.dark {
+  color-scheme: dark;
+  --clinic-canvas: #0b1120;
+  --clinic-surface: #111827;
+  --clinic-surface-muted: #1e293b;
+  --clinic-line: #1e293b;
+  --clinic-line-strong: #334155;
+  --clinic-ink: #f1f5f9;
+  --clinic-ink-muted: #cbd5e1;
+  --clinic-ink-subtle: #94a3b8;
+  --clinic-navy: #38bdf8;
+  --clinic-teal: #2dd4bf;
+  --clinic-teal-soft: rgba(45, 212, 191, 0.14);
+  --clinic-stable: #4ade80;
+  --clinic-stable-soft: rgba(74, 222, 128, 0.14);
+  --clinic-urgent: #fbbf24;
+  --clinic-urgent-soft: rgba(251, 191, 36, 0.14);
+  --clinic-danger: #f87171;
+  --clinic-danger-soft: rgba(248, 113, 113, 0.14);
+  --clinic-sidebar-bg: #0e1627;
+  --clinic-sidebar-border: #1e293b;
+  --clinic-sidebar-ink: #f1f5f9;
+  --clinic-sidebar-muted: #cbd5e1;
+  --clinic-sidebar-subtle: #94a3b8;
+  --clinic-sidebar-hover: #1e293b;
+  --clinic-sidebar-active-bg: rgba(45, 212, 191, 0.14);
+  --clinic-sidebar-active-ink: #2dd4bf;
+  --clinic-card-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  background-color: var(--clinic-canvas);
+  color: var(--clinic-ink);
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.dark body {
+  letter-spacing: 0.006em;
+}
+
+.clinic-card {
+  box-shadow: var(--clinic-card-shadow);
+}
+
+.clinic-sidebar {
+  background-color: var(--clinic-sidebar-bg);
+  border-color: var(--clinic-sidebar-border);
+  color: var(--clinic-sidebar-ink);
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--clinic-line-strong);
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}
